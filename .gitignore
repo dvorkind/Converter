@@ -1,0 +1,27 @@
+## Build Artifacts
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.xctest
+
+## Xcode User Settings
+xcuserdata/
+*.xcuserdatad
+*.xcuserstate
+
+## Swift Package Manager
+.build/
+.swiftpm/xcode/
+
+## Dependencies
+# Only ignore if you want to force fresh installs for others
+# Pods/
+# Carthage/Build/
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+## macOS specifics
+.DS_Store
